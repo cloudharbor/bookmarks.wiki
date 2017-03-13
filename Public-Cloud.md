@@ -16,3 +16,10 @@ http://cloud.idcquan.com/ycs/107667.shtml
 
 
 https://www.zhihu.com/question/28886875
+
+
+行业云：2016——游戏、视频
+
+SaaS：CRM、企业通信、团队协作
+
+云计算/云服务是2B的，不是2C的
