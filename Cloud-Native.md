@@ -59,4 +59,4 @@ Load Balance
 ***
 2015年7月22日 - Google宣布成立CNCF基金会，Kubernetes 1.0正式发布
 ***
-2014-11-13 - 亚马逊CTO Werner Vogels在re:invent大会上发布AWS Lambda服务
+2014年11月13日 - 亚马逊CTO Werner Vogels在re:invent大会上发布AWS Lambda服务
