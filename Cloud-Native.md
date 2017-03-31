@@ -59,7 +59,7 @@ Serverless Computing
 ***
 AWS Lambda
 ***
-Cloud Functions
+Google Cloud Functions
 ***
 API Gateway
 ***
