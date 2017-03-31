@@ -23,6 +23,13 @@ https://martinfowler.com/tags/microservices.html
 
 https://martinfowler.com/agile.html
 
+
+# Agile
+
+
+# DevOps
+
+
 # Bookmarks
 
 https://www.thoughtworks.com/
