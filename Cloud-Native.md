@@ -59,6 +59,8 @@ Serverless Computing
 ***
 AWS Lambda
 ***
+IBM Bluemix OpenWhisk
+***
 Google Cloud Functions
 ***
 API Gateway
