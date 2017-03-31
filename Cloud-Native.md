@@ -34,6 +34,7 @@ https://martinfowler.com/agile.html
 
 https://www.thoughtworks.com/
 
+https://martinfowler.com/articles/serverless.html
 
 ***
 Software Engineer (SE) / System Engineer (SE) / Solution Architect (SA)
