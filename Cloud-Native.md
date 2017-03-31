@@ -19,6 +19,12 @@ https://github.com/serverless/serverless
 
 https://serverless.com/
 
+https://github.com/openwhisk/openwhisk
+
+http://openwhisk.org/
+
+https://www.ibm.com/cloud-computing/bluemix/zh/openwhisk
+
 # Microservices
 
 https://martinfowler.com/
@@ -49,7 +55,11 @@ Backend as a Service (BaaS)
 ***
 Functions as a Service (FaaS)
 ***
+Serverless Computing
+***
 AWS Lambda
+***
+Cloud Functions
 ***
 API Gateway
 ***
