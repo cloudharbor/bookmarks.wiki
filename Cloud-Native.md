@@ -36,9 +36,21 @@ https://www.thoughtworks.com/
 
 
 ***
-Software Engineer
+Software Engineer (SE) / System Engineer (SE) / Solution Architect (SA)
 ***
-Service-Oriented Architecture
+Service-Oriented Architecture (SOA)
+***
+Backend as a Service (BaaS)
+***
+Functions as a Service (FaaS)
+***
+AWS Lambda
+***
+API Gateway
+***
+RESTful API
+***
+Enterprise Service Bus (ESB)
 ***
 
 2015年7月22日 - Google宣布成立CNCF基金会，Kubernetes 1.0正式发布
