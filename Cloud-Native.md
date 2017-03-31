@@ -21,7 +21,11 @@ https://martinfowler.com/
 
 https://martinfowler.com/tags/microservices.html
 
+https://martinfowler.com/agile.html
+
 # Bookmarks
+
+https://www.thoughtworks.com/
 
 
 ***
