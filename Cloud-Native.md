@@ -52,5 +52,8 @@ RESTful API
 ***
 Enterprise Service Bus (ESB)
 ***
-
+Message-Oriented Middleware (MOM)
+***
+Load Balance
+***
 2015年7月22日 - Google宣布成立CNCF基金会，Kubernetes 1.0正式发布
