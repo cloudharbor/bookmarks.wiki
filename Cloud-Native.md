@@ -48,6 +48,12 @@ https://martinfowler.com/articles/serverless.html
 
 http://www.linuxvirtualserver.org/
 
+https://github.com/google/seesaw
+
+https://github.com/alibaba/LVS
+
+https://www.centos.org/docs/5/html/Virtual_Server_Administration/
+
 ***
 Software Engineer (SE) / System Engineer (SE) / Solution Architect (SA)
 ***
