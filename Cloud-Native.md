@@ -12,6 +12,7 @@ CNCF Projects：
 * gRPC
 * CoreDNS
 
+https://pivotal.io/cloud-native
 
 # Serverless
 
