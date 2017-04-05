@@ -60,6 +60,8 @@ https://github.com/alibaba/LVS
 
 https://www.centos.org/docs/5/html/Virtual_Server_Administration/
 
+http://cbpn.io/ (Cloud Best Practices Network)
+
 ***
 Software Engineer (SE) / System Engineer (SE) / Solution Architect (SA) / System Architect (SA)
 ***
