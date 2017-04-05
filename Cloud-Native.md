@@ -46,6 +46,8 @@ https://en.wikipedia.org/wiki/Agile_software_development
 
 https://en.wikipedia.org/wiki/DevOps
 
+https://devops.com/
+
 # Bookmarks
 
 https://www.thoughtworks.com/
