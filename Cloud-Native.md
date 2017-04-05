@@ -36,12 +36,15 @@ https://martinfowler.com/tags/microservices.html
 
 https://martinfowler.com/agile.html
 
-
 # Agile
 
+http://agilemanifesto.org/
+
+https://en.wikipedia.org/wiki/Agile_software_development
 
 # DevOps
 
+https://en.wikipedia.org/wiki/DevOps
 
 # Bookmarks
 
@@ -60,7 +63,11 @@ https://www.centos.org/docs/5/html/Virtual_Server_Administration/
 ***
 Software Engineer (SE) / System Engineer (SE) / Solution Architect (SA) / System Architect (SA)
 ***
+Distributed System
+***
 Service-Oriented Architecture (SOA)
+***
+Microservices Architecture (MSA)
 ***
 Backend as a Service (BaaS)
 ***
@@ -85,6 +92,10 @@ Message-Oriented Middleware (MOM)
 Load Balance
 ***
 Linux Virtual Server (LVS)
+***
+软件架构师的12项修炼
+***
+Agile Manifesto (2001)
 ***
 2015年7月22日 - Google宣布成立CNCF基金会，Kubernetes 1.0正式发布
 ***
