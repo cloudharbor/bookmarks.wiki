@@ -11,6 +11,8 @@ CNCF Projects：
 * Linkerd
 * gRPC
 * CoreDNS
+* containerd
+* [rkt](https://github.com/coreos/rkt)
 
 https://pivotal.io/cloud-native
 
