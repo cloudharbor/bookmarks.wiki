@@ -1,5 +1,7 @@
 # 容器云
 
+Container as a Service （CaaS）
+
 ## Rancher Labs
 
 http://rancher.com/
@@ -32,3 +34,19 @@ https://c.163.com/
 ## 希云
 https://csphere.cn/
 
+## 灵雀云
+http://www.alauda.cn/
+
+## 有容云
+http://www.youruncloud.com/
+
+## 京东云·容器服务
+http://www.jcloud.com/products/dockers.html
+
+## DaoCloud
+https://www.daocloud.io/
+
+
+# 链接
+
+http://www.cnblogs.com/zhengyun_ustc/p/dockerstack.html
