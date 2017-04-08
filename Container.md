@@ -16,17 +16,19 @@ https://www.lagou.com/gongsi/j137405.html
 
 https://www.lagou.com/jobs/2956459.html?source=pl&i=pl-1
 
-http://news.china.com.cn/2016-09/13/content_39293045.htm
-
-据了解，网澈技术是一家合资公司，外方是Rancher Labs,其提供技术产品；中方是东网科技有限公司，由东北大学、沈阳市政府及战略投资者联合创立，定位为“数据与基础设施服务商”，其为网澈公司提供在华地区本地化的开发、市场渠道及商务支持，同时，东网科技也是Rancher在中国地区的总代理。网澈二字来源于双方企业名字的合体，东网与Rancher（源澈）。Rancher Labs与东网的携手将有助于提供“技术领先、安全可信”的容器服务。
-
-网澈公司总经理杨彦华
+http://www.infoq.com/cn/interviews/interview-with-qinxiaokang-talk-rancher-design
 
 Rancher Labs中国区总经理秦小康
 
 http://www.neunn.com/web-ce.html
 
 网澈技术有限公司，Neunn Rancher Technology Co., Ltd 成立于 2015 年9 月 4 日。由 Rancher Labs 与东网科技有限公司共同出资成立。网澈公司是Rancher Labs 在中国唯一的合资公司，享有 Rancher Labs 公司全线产品在中国区域的销售，增值产品研发、市场开拓与商务运作权。
+
+网澈公司总经理杨彦华
+
+http://news.china.com.cn/2016-09/13/content_39293045.htm
+
+据了解，网澈技术是一家合资公司，外方是Rancher Labs，其提供技术产品；中方是东网科技有限公司，由东北大学、沈阳市政府及战略投资者联合创立，定位为“数据与基础设施服务商”，其为网澈公司提供在华地区本地化的开发、市场渠道及商务支持，同时，东网科技也是Rancher在中国地区的总代理。网澈二字来源于双方企业名字的合体，东网与Rancher（源澈）。Rancher Labs与东网的携手将有助于提供“技术领先、安全可信”的容器服务。
 
 ## 网易蜂巢
 https://c.163.com/
