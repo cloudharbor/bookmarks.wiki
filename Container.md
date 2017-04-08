@@ -8,7 +8,7 @@ http://rancher.com/
 
 http://www.cnrancher.com/
 
-源澈科技开发（深圳）有限公司，是Rancher Labs在大中华区的分公司。分公司总部位于中国深圳，在北京与上海亦设有office。
+源澈科技开发（深圳）有限公司，是Rancher Labs在大中华区的分公司。分公司总部位于中国深圳，在北京与上海亦设有office。源澈科技开发（深圳）有限公司是容器云计算领域的明星企业。源澈科技开发（深圳）有限公司由硅谷云计算泰斗、CloudStack之父梁胜博士创建，目前已完成两轮累计三千万美元的融资。
 
 https://www.lagou.com/gongsi/j137405.html
 
