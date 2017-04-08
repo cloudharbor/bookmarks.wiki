@@ -45,9 +45,14 @@ http://www.youruncloud.com/
 ## 京东云·容器服务
 http://www.jcloud.com/products/dockers.html
 
+## 华为企业云·云容器引擎
+http://www.hwclouds.com/product/cce.html
+
 ## DaoCloud
 https://www.daocloud.io/
 
+## 精灵云
+https://www.ghostcloud.cn/
 
 # 链接
 
