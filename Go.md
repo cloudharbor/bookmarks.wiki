@@ -1,3 +1,7 @@
 # The Go Programming Language
 
 https://golang.org/
+
+[Golang中国](http://www.golangtc.com/)
+
+[Go语言中文网](http://studygolang.com/)
