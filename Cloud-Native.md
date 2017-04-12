@@ -50,6 +50,14 @@ https://en.wikipedia.org/wiki/DevOps
 
 https://devops.com/
 
+# Multicloud
+
+https://en.wikipedia.org/wiki/Multicloud
+
+http://www.infoworld.com/article/2611544/hybrid-cloud/why-you-should-care-about-multicloud.html
+
+http://searchcloudapplications.techtarget.com/definition/multi-cloud-strategy
+
 # Bookmarks
 
 https://www.thoughtworks.com/
