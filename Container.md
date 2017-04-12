@@ -2,12 +2,19 @@
 
 https://www.docker.com/
 
+https://github.com/docker/docker/releases
+
 2013年
 
 * LXC
 * Namespace
 * Control Groups (cgroups)
 * AUFS
+
+***
+
+* Docker 1.0
+https://blog.docker.com/2014/06/its-here-docker-1-0/
 
 
 # 容器云
