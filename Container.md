@@ -4,7 +4,9 @@ https://www.docker.com/
 
 https://github.com/docker/docker/releases
 
-2013年
+March 20, 2013
+
+June 9, 2014
 
 * LXC
 * Namespace
