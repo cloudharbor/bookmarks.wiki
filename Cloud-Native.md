@@ -38,7 +38,7 @@ https://martinfowler.com/tags/microservices.html
 
 https://martinfowler.com/agile.html
 
-* 康威定律（Conway's Law）
+* 康威定律（Conway's Law）：设计系统的组织产生的设计和架构等价于组织间的沟通结构
 
 http://www.melconway.com/Home/Conways_Law.html
 
@@ -50,7 +50,7 @@ Problem too complicated? Ignore details.
 Not enough resources? Give up features.
 --Eric Hollnagel (2009)
 
-* 逆康威定律
+* 逆康威定律：如果想改变一个设计架构方式，首先要改变组织结构。
 
 http://insights.thoughtworkers.org/tech-radar-and-microservices-architecture/?utm_source=tuicool&utm_medium=referral
 
