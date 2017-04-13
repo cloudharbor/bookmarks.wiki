@@ -38,12 +38,23 @@ https://martinfowler.com/tags/microservices.html
 
 https://martinfowler.com/agile.html
 
-* 康威定律
+* 康威定律（Conway's Law）
+
+Organizations which design systems are constrained to produce designs which are copies of the communication structures of these organizations. - Melvin Conway (1967)
+
+Adding manpower to a late software project makes it later. --Fred Brooks (1975)
+
+Problem too complicated? Ignore details. 
+Not enough resources?Give up features.
+--Eric Hollnagel (2009)
+
 * 逆康威定律
 
 http://insights.thoughtworkers.org/tech-radar-and-microservices-architecture/?utm_source=tuicool&utm_medium=referral
 
 http://www.tuicool.com/articles/jmy2QjB
+
+https://yq.aliyun.com/articles/8611
 
 # Agile
 
