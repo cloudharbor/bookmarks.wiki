@@ -38,6 +38,13 @@ https://martinfowler.com/tags/microservices.html
 
 https://martinfowler.com/agile.html
 
+* 康威定律
+* 逆康威定律
+
+http://insights.thoughtworkers.org/tech-radar-and-microservices-architecture/?utm_source=tuicool&utm_medium=referral
+
+http://www.tuicool.com/articles/jmy2QjB
+
 # Agile
 
 http://agilemanifesto.org/
