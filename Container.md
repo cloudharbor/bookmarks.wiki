@@ -28,6 +28,10 @@ https://github.com/kubernetes/kubernetes/releases
 
 https://github.com/kubernetes/kubernetes/milestones
 
+# Apache Mesos
+
+http://mesos.apache.org/
+
 # 容器云
 
 Container as a Service （CaaS）
