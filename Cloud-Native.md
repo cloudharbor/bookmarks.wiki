@@ -40,12 +40,14 @@ https://martinfowler.com/agile.html
 
 * 康威定律（Conway's Law）
 
-Organizations which design systems are constrained to produce designs which are copies of the communication structures of these organizations. - Melvin Conway (1967)
+http://www.melconway.com/Home/Conways_Law.html
+
+Organizations which design systems are constrained to produce designs which are copies of the communication structures of these organizations. --Melvin Conway (1967)
 
 Adding manpower to a late software project makes it later. --Fred Brooks (1975)
 
 Problem too complicated? Ignore details. 
-Not enough resources?Give up features.
+Not enough resources? Give up features.
 --Eric Hollnagel (2009)
 
 * 逆康威定律
