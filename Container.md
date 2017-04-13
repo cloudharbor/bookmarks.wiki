@@ -24,6 +24,10 @@ https://blog.docker.com/2017/03/docker-enterprise-edition/
 
 https://kubernetes.io/
 
+https://github.com/kubernetes/kubernetes/releases
+
+https://github.com/kubernetes/kubernetes/milestones
+
 # 容器云
 
 Container as a Service （CaaS）
